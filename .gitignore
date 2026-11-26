@@ -1,0 +1,13 @@
+# Participant data contains personal information - never commit it
+data/
+*.csv
+
+# Event-specific assets
+certTemplates/
+fonts/
+*.ttf
+*.otf
+
+__pycache__/
+.venv/
+.env

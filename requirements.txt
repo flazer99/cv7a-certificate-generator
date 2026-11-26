@@ -1,0 +1,4 @@
+fastapi
+uvicorn
+pandas
+Pillow>=9.2
